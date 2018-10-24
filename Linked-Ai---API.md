@@ -1,5 +1,3 @@
-# Linked Ai - API
-
 The API for labeling training data on demand with high quality results for AI applications, powered by humans.
 
 ## Introduction
