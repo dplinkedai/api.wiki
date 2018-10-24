@@ -1,2 +1,2 @@
-* Home:Home
-** Get started:Get started
+* [[Home|Home]]
+  * [[Get Started]]
