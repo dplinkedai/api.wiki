@@ -10,6 +10,27 @@ To create a project in Linked Ai you need to have a data set to work with, in th
 
 Our demo data set contain 50 images of road signs like this ones:
 
-/////// images //////////
+![](https://github.com/dplinkedai/api/blob/master/img/20180906_182339.jpg)
+![](https://github.com/dplinkedai/api/blob/master/img/20180907_095837.jpg)
 
-DatasetId: 19fdb340-bf3c-11e8-a687-2b6e95759375
+`DatasetId: 19fdb340-bf3c-11e8-a687-2b6e95759375`
+
+# Create Project
+
+After you have your dataset id is time to create your own project using Linked Ai API.
+
+`https://api.linkedai.co/v1/`
+
+To create a project request you need to use this _`POST`_ request:
+
+`projects/request`
+
+body:
+
+`{
+    "name":"Prueba1",
+    "instructions":"Tag cars and people",
+    "labelFormat":"XY",
+    "exportType":"csv",
+    "user":"7647d510-c1c4-11e8-ae19-efcf72e7c734"
+}`
