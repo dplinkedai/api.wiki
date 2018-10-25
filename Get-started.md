@@ -84,6 +84,10 @@ After create your project request you need to configure it with the classes you 
     "color":"green"
 }]`
 
+To configure your project request use this _`PUT`_
+
+`projects/request/{projectId}`
+
 And the request looks like:
 
 `{
@@ -107,3 +111,28 @@ The response will look like:
 `{
     "status": true,
 }`
+
+# Execute your project
+
+When your project request is configure, you are ready to send the project to be execute by our human force that will tag the data for you, following your instructions, for this you need to use this _`POST`_ request:
+
+`projects/`
+
+With this body:
+
+`{
+	"user": "7647d510-c1c4-11e8-ae19-efcf72e7c73f",
+	"projectId": "e8894430-c212-11e8-80ad-3f87bcd9f36a"
+}`
+
+You need to send your _user_ token and the _projectId_ if everything is correct we will receive your request and magic start's, you will be notified via email when your project is done.(Working with demo datasets is free)
+
+The project response is:
+
+`{
+    "status": "pending",
+    "createdAt": 1540449684936
+}`
+
+The initial state of your project is _pending_ and it will be review by one of our QA managers how will verify the data and if everything is correct accept the project and the labelers will start working.
+
