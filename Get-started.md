@@ -28,9 +28,9 @@ To create a project request you need to use this _`POST`_ request:
 body:
 
 `{
-    "name":"Prueba1",
-    "instructions":"Tag cars and people",
+    "name":"Road signs project",
+    "instructions":"Tag all road signs in the image",
     "labelFormat":"XY",
     "exportType":"csv",
-    "user":"7647d510-c1c4-11e8-ae19-efcf72e7c734"
+    "user":"7647d510-c1c4-11e8-ae19-efcf72e7c73f"
 }`
