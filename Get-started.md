@@ -4,11 +4,11 @@ The first step to work with Linked Ai API is signup in our platform http://linke
 
 This token is the main key to access the API.
 
-# Demo Dataset
+# Demo Data set
 
-To create a project in Linked Ai you need to have a dataset to work with, in this quick demo we are going to use a  [[pre upload dataset|Demo dataset]] you can use when ever you want, if you want to use your own dataset [[see this|Dataset]] to know how to upload your own.
+To create a project in Linked Ai you need to have a data set to work with, in this quick demo we are going to use a  [[pre uploaded data set|Demo data set]], if you want to use your own data set [[go here|Data set]] to learn how to upload your own.
 
-Our demo dataset contain 50 images of road signs like this ones:
+Our demo data set contain 50 images of road signs like this ones:
 
 /////// images //////////
 
