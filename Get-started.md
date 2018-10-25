@@ -73,4 +73,37 @@ You will get a response similar to this one:
 
 # Configure project request
 
-After create your project request you need to configure it
+After create your project request you need to configure it with the classes you want to be labeled in the dataset. Here is an example of a json with the classes to tag in this demo, if you want to see more about how to create your classes json see the doc.
+
+`[{
+    "name":"car",
+    "color":"blue"
+},
+{
+    "name":"people",
+    "color":"green"
+}]`
+
+And the request looks like:
+
+`{
+    "user": "7647d510-c1c4-11e8-ae19-efcf72e7c73f",
+    "datasetId":"19fdb340-bf3c-11e8-a687-2b6e95759375",
+    "labelType":"2dbox",
+    "classes":[{
+        "name":"car",
+       	"color":"blue"
+    },
+    {
+        "name":"people",
+        "color":"green"
+     }]
+}`
+
+The _user_ is the token you receive before, the _datasetId_ is the one you get from the demo data set or after creating your own data set, the _labelType_ is the the kind of labeling you want: 2dbox, segmentation, polygon, line, etc. The _classes_ are the ones you need in your model.
+
+The response will look like:
+
+`{
+    "status": true,
+}`
