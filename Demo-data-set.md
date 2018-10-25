@@ -1,4 +1,4 @@
-We have create a small demo data set for you test our API for free.
+We have created a small demo data set for you test our API for free.
 
 This data set is 50 images road signs from Colombia and you can take a look here:
 
