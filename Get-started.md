@@ -15,11 +15,13 @@ Our demo data set contain 50 images of road signs like this ones:
 
 `DatasetId: 19fdb340-bf3c-11e8-a687-2b6e95759375`
 
-# Create Project
-
-After you have your dataset id is time to create your own project using Linked Ai API.
+# Linked Ai API
 
 `https://api.linkedai.co/v1/`
+
+# Create Project request
+
+After you have your dataset id is time to create your own project using Linked Ai API.
 
 To create a project request you need to use this _`POST`_ request:
 
@@ -34,3 +36,41 @@ body:
     "exportType":"csv",
     "user":"7647d510-c1c4-11e8-ae19-efcf72e7c73f"
 }`
+
+The _name_ is the main identifier of your project, the _instructions_ are one of the most important components of the project, where is where you explain the kind of work you need to be done, the _labelFormat_ is the way you want to receive the the data back to you, the _exportType_ is the response you will get when the data is labeled and the _user_ is the token you receive before.
+
+You will get a response similar to this one:
+
+`{
+    "userId": "7647d510-c1c4-11e8-ae19-efcf72e7c73f",
+    "projectId": "55b2aaa0-d817-11e8-9a7b-81b17fa1dcbe",
+    "name": "Road signs project",
+    "instructions": "Tag all road signs in the image",
+    "labelFormat": "XY",
+    "exportType": "csv",
+    "createdAt": 1540445536843,
+    "lastModify": 1540445536843
+}`
+
+# Get project requests
+
+If you want to see all the projects you have create you can use this _`GET`_ request:
+
+`projects/request/{userId}/list/`
+
+You will get a response similar to this one:
+
+`[ {
+    "userId": "7647d510-c1c4-11e8-ae19-efcf72e7c73f",
+    "projectId": "55b2aaa0-d817-11e8-9a7b-81b17fa1dcbe",
+    "name": "Road signs project",
+    "instructions": "Tag all road signs in the image",
+    "labelFormat": "XY",
+    "exportType": "csv",
+    "createdAt": 1540445536843,
+    "lastModify": 1540445536843
+} ]`
+
+# Configure project request
+
+After create your project request you need to configure it
