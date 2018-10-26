@@ -18,3 +18,7 @@ If you need to upload more images you can drop them whenever you like in the dro
 
 
 If you want to create a project with this dataset take a look in [[Get started]].
+
+# Delete data
+
+We are working on this, but if you need to do it please contact diego@linkedai.co
