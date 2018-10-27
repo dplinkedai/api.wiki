@@ -128,3 +128,11 @@ The project response is:
 
 The initial state of your project is _pending_ and it will be review by one of our QA managers who will verify the data and if everything is correct accept the project and the labelers will start working.
 
+# Data tagged
+
+When we receive your data our taggers work like this with it and you get back a JSON to put in your model training.
+
+![](https://github.com/dplinkedai/api/blob/master/img/Screen%20Shot%202018-10-26%20at%207.49.30%20PM.png)
+![](https://github.com/dplinkedai/api/blob/master/img/Screen%20Shot%202018-10-26%20at%207.50.01%20PM.png)
+
+
